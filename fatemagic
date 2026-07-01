@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fate.Magic 玄魔法務店</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: system-ui, -apple-system, sans-serif;
+        }
+        :root {
+            --black: #0A0A0A;
+            --dark-bg: #190F14;
+            --pink: #D883A2;
+            --gray: #B8B8B8;
+            --light-gray: #D1D1D1;
+        }
+        body {
+            background-color: var(--black);
+            color: var(--light-gray);
+            line-height: 1.7;
+        }
+        /* 導覽列 */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 6%;
+            background-color: rgba(10,10,10,0.95);
+            position: sticky;
+            top: 0;
+            z-index: 99;
+            border-bottom: 1px solid #22151b;
+        }
+        .logo {
+            color: var(--pink);
+            font-size: 22px;
+            font-weight: 500;
+        }
+        .nav-links a {
+            color: var(--gray);
+            text-decoration: none;
+            margin-left: 28px;
+            transition: 0.3s;
+        }
+        .nav-links a:hover {
+            color: var(--pink);
+        }
+        .btn-pink {
+            background: var(--pink);
+            color: var(--black);
+            padding: 9px 20px;
+            border-radius: 2px;
+            border: none;
+            cursor: pointer;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+        .btn-pink:hover {
+            background: #c46f8e;
+        }
+        /* 全域容器區塊 */
+        section {
+            padding: 70px 6%;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        h2 {
+            color: var(--pink);
+            font-size: 28px;
+            margin-bottom: 35px;
+            text-align: center;
+        }
+        /* 首屏banner */
+        .hero {
+            height: 88vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: linear-gradient(rgba(10,10,10,0.85),rgba(10,10,10,0.92)), url("banner.jpg") center/cover no-repeat;
+        }
+        .hero h1 {
+            color: var(--pink);
+            font-size: 42px;
+            margin-bottom: 18px;
+        }
+        .hero p {
+            max-width: 600px;
+            color: var(--gray);
+            font-size: 17px;
+            margin-bottom: 32px;
+        }
+        /* 商品卡片 */
+        .goods-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+            gap: 30px;
+        }
+        .card {
+            background: var(--dark-bg);
+            border: 1px solid #2c1c24;
+            padding: 22px;
+            transition: 0.3s;
+        }
+        .card:hover {
+            border-color: var(--pink);
+        }
+        .card img {
+            width: 100%;
+            height: 240px;
+            object-fit: cover;
+            filter: brightness(0.85);
+            margin-bottom: 16px;
+        }
+        .card h3 {
+            color: var(--pink);
+            margin-bottom: 10px;
+        }
+        .price {
+            margin-top: 12px;
+            font-size: 19px;
+            color: var(--pink);
+            font-weight: 500;
+        }
+        /* 聯絡表單 */
+        form {
+            max-width: 700px;
+            margin: 0 auto;
+            background: var(--dark-bg);
+            padding: 35px;
+        }
+        input, textarea {
+            width: 100%;
+            background: #0f0a0d;
+            border: 1px solid #2c1c24;
+            padding: 12px;
+            margin-bottom: 18px;
+            color: var(--light-gray);
+        }
+        input:focus, textarea:focus {
+            outline: none;
+            border-color: var(--pink);
+        }
+        /* 頁尾 */
+        footer {
+            background: var(--dark-bg);
+            padding: 40px 6%;
+            text-align: center;
+            color: #888;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <!-- 導覽 -->
+    <nav>
+        <div class="logo">Fate.Magic </div>
+        <div class="nav-links">
+            <a href="#home">首頁</a>
+            <a href="#about">關於本店</a>
+            <a href="#goods">法器商品</a>
+            <a href="#service">儀式服務</a>
+            <a href="#review">客戶反饋</a>
+            <a href="#faq">常見問答</a>
+            <a href="#contact">聯絡我們</a>
+            <button class="btn-pink">線上諮詢</button>
+        </div>
+    </nav>
+
+    <!-- 首屏 -->
+    <section class="hero" id="home">
+        <h1>Fate.Magic</h1>
+        <p>黑白魔法儀式｜開光專屬法器｜一對一靈性調理，溫柔化解阻礙，引導自身福運</p>
+        <button class="btn-pink">查看服務項目</button>
+    </section>
+
+    <!-- 關於本店 -->
+    <section id="about">
+        <div class="container">
+            <h2>關於本店</h2>
+            <div style="display:grid; grid-template-columns:1fr 1fr; gap:40px; align-items:center;">
+                <div>
+                    <p>Fate.Magic 本店專注傳統靈性儀式與純正開光法器，堅持本心，不誇大功效，以誠心對待每一位客人。
+                    <br><br>本店只提供線上服務，所有法器均經專屬開光流程，適合財運、感情、事業、淨化等需求。</p>
+                </div>
+                <div>
+                    <img src="shop.jpg" style="width:100%; border:1px solid #D883A2; filter:brightness(0.8);">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 法器商品 -->
+    <section id="goods" style="background:var(--dark-bg);">
+        <div class="container">
+            <h2>開光法器 · 報價一覽</h2>
+            <div class="goods-grid">
+                <!-- 商品1 -->
+                <div class="card">
+                    <img src="crystal.jpg">
+                    <h3>招財白水晶開光手串</h3>
+                    <p>淨化負能量、穩定財運、適合上班族創業者，附開光證明</p>
+                    <div class="price">HK$ 388</div>
+                </div>
+                <!-- 商品2 -->
+                <div class="card">
+                    <img src="incense.jpg">
+                    <h3>淨化驅煞專用香組</h3>
+                    <p>居家、辦公室淨化空間，消除穢氣，一套30支</p>
+                    <div class="price">HK$ 228</div>
+                </div>
+                <!-- 商品3 -->
+                <div class="card">
+                    <img src="talisman.jpg">
+                    <h3>複合開運符咒套組</h3>
+                    <p>財運+人緣雙效，隨身攜帶或放錢包</p>
+                    <div class="price">HK$ 468</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 儀式服務 -->
+    <section id="service">
+        <div class="container">
+            <h2>各式儀式服務報價</h2>
+            <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(320px,1fr)); gap:25px;">
+                <div class="card">
+                    <h3>感情和合儀式</h3>
+                    <p>修復緣份線、提升關係、化解爭執</p>
+                    <div class="price">HK$ 1280</div>
+                </div>
+                <div class="card">
+                    <h3>事業財運開運</h3>
+                    <p>提升客源、升職加薪、破除財庫阻礙</p>
+                    <div class="price">HK$ 980</div>
+                </div>
+                <div class="card">
+                    <h3>斬斷分離儀式</h3>
+                    <p>斬斷目標雙方緣分線，並有效防止舊情復熾</p>
+                    <div class="price">HK$ 780</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 客戶反饋 -->
+    <section id="review" style="background:var(--dark-bg);">
+        <div class="container">
+            <h2>客戶真實反饋</h2>
+            <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:25px;">
+                <div class="card">
+                    <p>做完和合儀式一個月，佢有哄翻我，最近相處都冇再嘈交了。</p>
+                    <p style="color:var(--pink); margin-top:12px;">——匿名客人</p>
+                </div>
+                <div class="card">
+                    <p>佩戴左水晶後工作順利左好多，多左好多單訂單，運氣係有明顯變好。</p>
+                    <p style="color:var(--pink); margin-top:12px;">——創業客戶</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+        <div class="container">
+            <h2>常見問答</h2>
+            <div class="card" style="margin-bottom:15px;">
+                <h3>遠距離可以進行儀式嗎？</h3>
+                <p>可以，本店支援全港及海外遠距儀式，只需提供基本資料即可辦理。</p>
+            </div>
+            <div class="card">
+                <h3>法器收到後需要如何保養？</h3>
+                <p>避免隨意讓他人觸碰。避免接觸水</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 聯絡我們 -->
+    <section id="contact" style="background:var(--dark-bg);">
+        <div class="container">
+            <h2>聯絡我們</h2>
+            <div style="display:grid; grid-template-columns:1fr 1fr; gap:40px; margin-bottom:40px;">
+                <div>
+                    <h3 style="color:var(--pink); margin-bottom:16px;">諮詢渠道</h3>
+                    <p>IG：Fate.Magic</p>
+                    <p>Facebook：Fate.Magic </p>
+                    <p>WhatsApp：XXXX XXXX</p>
+                    <p>營業時間：24Hours</p>
+                </div>
+                <div>
+                    <h3 style="color:var(--pink); margin-bottom:16px;">線上留言</h3>
+                    <form>
+                        <input type="text" placeholder="你的稱呼">
+                        <input type="text" placeholder="聯絡方式">
+                        <textarea rows="4" placeholder="寫下你的需求或疑問"></textarea>
+                        <button class="btn-pink" style="width:100%;">送出諮詢</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 頁尾 -->
+    <footer>
+        <p>© 2026 Fate.Magic 保留所有權利</p>
+        <p style="margin-top:8px;">所有服務僅作心靈輔助，不替代醫療、法律專業諮詢</p>
+    </footer>
+</body>
+</html>
